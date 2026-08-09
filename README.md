@@ -1,8 +1,9 @@
 # omp 镜像发布 Workflow
 
 定时检测 [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) 的新 release，
-一旦上游发布新版本，就用**该 tag 的源码 + 最新 bun canary** 交叉编译全部 7 个平台
-的二进制，并发布到**你自己的 GitHub 仓库**。
+一旦上游发布新版本，就用**该 tag 的源码 + 最新
+[bun canary](https://github.com/oven-sh/bun/releases/tag/canary)** 交叉编译全部
+7 个平台的二进制，并发布到**你自己的 GitHub 仓库**。
 
 ## 工作原理
 
